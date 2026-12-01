@@ -97,7 +97,7 @@ Nicht realisierte Zusammenfassung.
 Nicht realisierte Zusammenfassung.
 
 ### [[5. Schweizer Geschichte]]
-Die Schweizer geschichte vom [[5.1 CH Ancien Régimie|Ancien Regime]] bis circa [[5.6 CH Moderner Bundesstaat|Heute]].
+Die Schweizer geschichte vom [[5.1 CH Ancien Régime|Ancien Regime]] bis circa [[5.6 CH Moderner Bundesstaat|Heute]].
 
 ---
 
