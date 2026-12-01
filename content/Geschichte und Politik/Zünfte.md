@@ -7,3 +7,5 @@ Zusammenschluss von Handwerker und Kaufleute die ihren eigenen Beruf representie
 | 9 Zimmerer    | 10 Dachdecker | 11 Schneider | 12 Bäcker    |
 | 13 Sattler    | 14 Schmiede   | 15 Kürschner | 16 Gerber    |
 
+# Zunftzwang
+Bestimmte Berufe dürfen nur von Mitgliedern einer entsprechenden Zunft ausgeübt werden.
