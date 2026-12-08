@@ -89,7 +89,7 @@ Dabei wird das -(d)re mit einem -du ersetzt.
 | nous           | avons     | -du | attendu            |
 | vous           | avez      | -du | attendu            |
 | ils / elles    | ont       | -du | attendu            |
-### Negativ Formen
+### Form pas de (kein)
 Wie das ne ... pas hinzugefügt wird.
 
 | Personne       | [[Avoir]] |     | attendre (bleiben) |
@@ -100,6 +100,18 @@ Wie das ne ... pas hinzugefügt wird.
 | nous           | n'avons   | pas | attendu            |
 | vous           | n'avez    | pas | attendu            |
 | ils / elles    | n'ont     | pas | attendu            |
+### Formen assez de (genug)
+Wie das ne ... pas hinzugefügt wird.
+#DoNext 
+
+| Personne       | [[Avoir]] |     | attendre (bleiben) |
+| -------------- | --------- | --- | ------------------ |
+| je             |           |     | attendu            |
+| tu             |           |     | attendu            |
+| il / elle / on |           |     | attendu            |
+| nous           |           |     | attendu            |
+| vous           |           |     | attendu            |
+| ils / elles    |           |     | attendu            |
 ## Irreguläre
 | Français | Participe passé | Allemand                |
 | -------- | --------------- | ----------------------- |

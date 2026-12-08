@@ -6,8 +6,8 @@ $$
 \begin{matrix} 
 N = \mathrm{Nenner} \\
 Z = \mathrm{Zähler} \\
-x \in \mathbb{R} \\ \\
-\displaystyle 1\frac{N}{Z} = 1+\frac{N}{Z} \not= 1*\frac{N}{Z}\\ \\
+x \in \mathbb{R} \\[1em]
+\displaystyle 1\frac{N}{Z} = 1+\frac{N}{Z} \not= 1*\frac{N}{Z}\\[1em]
 \displaystyle 1\frac{N}{Z}x = \left( 1+\frac{N}{Z} \right) *x \not= 1*\frac{N}{Z}*x\\
 
 \end{matrix}

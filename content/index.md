@@ -15,6 +15,19 @@ Anfängliche neue Grundlagen der Algebra in Funktionen, Gleichungen und Textaufg
 ### [[3. Lineare Gleichungssysteme]]
 Wie man mit mehreren variablen das Resultat bekommt einer Gelichung.
 
+### [[4. Datenanalyse]]
+Datenschreibweise mit den Datenfachbegriffen.
+
+### ~~[[5. Funktionen II, Gleichungen II, Ungleichungen]]~~
+Nicht realisierte Zusammenfassung.
+
+### ~~[[6. Potenzieren, Radizieren]]~~
+Nicht realisierte Zusammenfassung.
+
+### ~~[[7. Funktionen III, Gleichungen III]]~~
+Nicht realisierte Zusammenfassung.
+
+
 ---
 
 ## Chemie
@@ -78,14 +91,22 @@ Nicht realisierte Zusammenfassung.
 ### [[2. Trigonometrie]]
 sin, cos, tan und der Einheitskreis.
 
+### ~~[[3. Planimetrie II]]~~
+Nicht realisierte Zusammenfassung.
+
+### ~~[[4. Stereometrie]]~~
+Nicht realisierte Zusammenfassung.
+
+### [[5. Vektrogeometrie]]
+Vektorberechnungen.
+
 ---
 
 ## Geschichte und Politik
 Für Ludwig XIV in den Krieg Ziehen, ist mein Traum.
 
 ### [[1. Absolutismus]]
-Vor und während Ludwig XIV.
-"L'État, c'est moi" -Ludwig XIV
+Vor und während Ludwig XIV. "L'État, c'est moi" -Ludwig XIV
 
 ### [[2. Französische Revolution]]
 Was Ludwig XIV erstellt hat, hat Ludwig XVI ruiniert.
@@ -98,6 +119,12 @@ Nicht realisierte Zusammenfassung.
 
 ### [[5. Schweizer Geschichte]]
 Die Schweizer geschichte vom [[5.1 CH Ancien Régime|Ancien Regime]] bis circa [[5.6 CH Moderner Bundesstaat|Heute]].
+
+### ~~[[6. Industrialisierung]]~~
+Nicht realisierte Zusammenfassung.
+
+### ~~[[7. Nationalismus, Imperialismus]]~~
+Nicht realisierte Zusammenfassung.
 
 ---
 
@@ -124,6 +151,8 @@ Grundbausatz für Politik, Recht, Wirtschaft, und Geselschaft.
 ### [[3.1 Familienrecht und Erbrecht]]
 Tiefe erkundung vom Familien- und Erbrecht.
 
+### [[3.2 Obligationenrecht]]
+Obligation der Verträge im Rechtswesen.
 
 
 

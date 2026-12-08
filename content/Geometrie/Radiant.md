@@ -6,7 +6,7 @@ aliases:
 Das Bogenmass entspricht dem Radius, somit ist im Einheitskreis der Umfang $2\pi$. 
 $$
 r = Radius\\
-b = Bogenmass\\ \\
+b = Bogenmass\\[1em]
 b = \frac{\pi}{180} \cdot r\cdot \alpha\\
 b = e\cdot arc(\alpha)\\
 \alpha = \frac{180\cdot b}{\pi \cdot r}

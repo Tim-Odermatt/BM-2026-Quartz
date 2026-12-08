@@ -1,0 +1,17 @@
+views:
+  - type: list
+    name: View
+    filters:
+      and:
+        - file.hasTag("DoNext", "AskNext", "searchnext")
+        - or:
+            - file.inFolder("BM Schule")
+            - file.path.containsAny("Algebra", "Chemie", "Deutsch", "Englisch", "Französisch", "Geometrie", "Geschichte und Politik", "IDAF", "IDPA", "Physik", "Wirtschaft und Recht")
+    order:
+      - file.name
+      - file.tags
+    sort:
+      - property: file.tags
+        direction: ASC
+    cardSize: 190
+    imageAspectRatio: 1
