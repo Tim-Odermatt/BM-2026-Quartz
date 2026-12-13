@@ -1,6 +1,6 @@
 # Bedingungen
 Ich und ==🟢Tim F.== Presentieren uns gegenseitig mit einer interaktiven konversation.
-Dies für den Test 3 Minuten und dannach über ein vorgegebenes Thema (Sujet) diskutieren. Siehe die [[Unterricht vom 2026.12.07#Example questions pour la test|Unterrichtszusammenfassung]].
+Dies für den Test 3 Minuten und dannach über ein vorgegebenes Thema (Sujet) diskutieren. Siehe die [[BM Schule/Französisch/Unterrichtszusammenfassung/Unterricht vom 2026.12.07#Example questions pour la test|Unterrichtszusammenfassung]].
 ## Einfache Zeit erweiterung
 Falls etwas offen gesagt wird kann grüntlich nachgefragt werden.
 A- Ich möchte studieren.
@@ -22,7 +22,7 @@ Bonjour.
 8. ~~Mes loisirs, c'est la randonnée.~~ => J'aime faire de la ranndonée.
 9. J'aime écouter de la musique. (Ich höre gerne Musik.)
 	=> ==🟢Quel genre de musique aimes-tu écouter ? (Welche musik hörst du gerne?)==
-	=> J'aime écouter du hip-hop, du rap et du breakcore.
+	=> J'aime écouter du hip-hop, du rap et du breakcorce.
 10. Je ne joue plus d'instrument. (Ich spiele kein Instrument mehr.)
 	=> ==🟢De quel instrument jouais-tu ? (Welches Instrument hast du gespielt?)==
 	=> J'ai joué de la basse électrique pendant trois ans. (Ich habe drei Jahre lang E-Bass gespielt)

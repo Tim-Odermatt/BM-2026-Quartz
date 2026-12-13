@@ -43,7 +43,7 @@ Was ist ein Atommodelle und was sind Atome und Isotope.
 Wie ist das Periodensystem strukturiert und was ist ein Atomradius und Elektronegativität.
 
 ### [[4. Moleküle und ZMK]]
-Einführung der Nichtmetall bindungen (Moleküle) und [[Zwischenmolekulare Kräfte|ZMK]].
+Einführung der Nichtmetall bindungen (Moleküle) und [[4.5 Zwischenmolekulare Kräfte|ZMK]].
 
 ---
 
@@ -67,6 +67,12 @@ C Eins oder gar keins, ansonsten C Vier und zehn Bier.
 ### [[Present simple and present continuous|Present sim. / cont.]]
 Kinda ass summary not gonna lie.
 
+### CAE
+Mein Ziel von C1 in Englisch.
+
+#### [[CAE Road to exam]]
+Auflistung von meinem Weg zum C1.
+
 ---
 
 ## Französisch
@@ -77,6 +83,12 @@ Das erste Thema, dabei handelt es sich regelrecht um einen Neuanfang.
 
 ### [[2. Et avec ceci]]
 Passé composé, Teilungsartikel und Adjektive formen.
+
+### DELF DALF
+Der Unterricht von dem DELF DALF.
+
+#### [[Delf Dalf Unterricht]]
+Auflistung vom gelernten im Unterricht.
 
 ---
 
